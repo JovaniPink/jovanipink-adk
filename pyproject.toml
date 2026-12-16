@@ -7,7 +7,7 @@ requires-python = ">=3.11"
 license = {text = "MIT"}
 authors = [{name = "Jovani Pink"}]
 dependencies = [
-  "google-adk==2.7.1",
+  "google-adk==2.16.1",
 ]
 
 [build-system]
