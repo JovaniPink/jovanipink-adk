@@ -26,7 +26,7 @@ class AdapterAndSyntheticTests(unittest.TestCase):
         self.verified = verify_skill_bundle(build_synthetic_bundle(), policy)
 
     def test_exact_adk_version_and_toolset_conversion(self) -> None:
-        self.assertEqual("2.7.1", importlib.metadata.version("google-adk"))
+        self.assertEqual("2.17.1", importlib.metadata.version("google-adk"))
         adapter = AdkRuntimeAdapter()
         toolset = adapter.to_skill_toolset(self.verified)
         self.assertIsInstance(toolset, SkillToolset)

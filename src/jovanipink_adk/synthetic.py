@@ -41,7 +41,7 @@ def build_synthetic_bundle(
     *,
     lifecycle_state: LifecycleState = "evaluated",
     valid_until: str = "2099-01-01T00:00:00Z",
-    adk_version: str = "2.7.1",
+    adk_version: str = "2.17.1",
     skill_name: str = "fictional-support-policy",
     skill_content: str = DEFAULT_SKILL,
     reference_content: bytes = DEFAULT_REFERENCE,

@@ -20,7 +20,7 @@ class AdkRuntimeAdapter:
     """Create ADK toolsets only from immutable, already verified bundle objects."""
 
     VERSION = "0.1.0"
-    ADK_VERSION = "2.7.1"
+    ADK_VERSION = "2.17.1"
     CORE_TOOL_NAMES = ("list_skills", "load_skill", "load_skill_resource")
 
     def __init__(

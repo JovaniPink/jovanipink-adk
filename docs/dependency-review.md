@@ -1,11 +1,11 @@
 # Dependency Review
 
-Version 0.1 has one direct runtime dependency: `google-adk==2.7.1`. The project requires Python 3.11 or newer and uses `uv` with a committed lockfile. Development tools are pinned separately: `hatchling==1.27.0`, `mypy==1.20.2`, `pip-audit==2.10.1`, `ruff==0.15.12`, and `types-jsonschema==4.26.0.20260518`.
+Version 0.1 has one direct runtime dependency: `google-adk==2.17.1`. The project requires Python 3.11 or newer and uses `uv` with a committed lockfile. Development tools are pinned separately: `hatchling==1.27.0`, `mypy==1.20.2`, `pip-audit==2.10.1`, `ruff==0.15.12`, and `types-jsonschema==4.26.0.20260518`.
 
 The reviewed Google ADK wheel has SHA-256:
 
 ```text
-cd21e37c9846a80086fd880924aa5548e625ef85178122b40cda81ef5316129f
+5c020ff3af8ae0a387794014e6e4683b022c0bfbfd813081dd09ef8c0a802f9f
 ```
 
 The lockfile contains the exact ADK wheel and source-distribution hashes plus hashes for every transitive registry artifact. The dependency review rejects Git, path, URL, or unpinned direct sources other than this repository's editable local package.

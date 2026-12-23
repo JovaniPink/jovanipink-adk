@@ -9,9 +9,9 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-EXPECTED_ADK = "2.7.1"
+EXPECTED_ADK = "2.17.1"
 EXPECTED_ADK_WHEEL = (
-    "sha256:cd21e37c9846a80086fd880924aa5548e625ef85178122b40cda81ef5316129f"
+    "sha256:5c020ff3af8ae0a387794014e6e4683b022c0bfbfd813081dd09ef8c0a802f9f"
 )
 HASH = re.compile(r"^sha256:[0-9a-f]{64}$")
 

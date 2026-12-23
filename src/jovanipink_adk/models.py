@@ -78,7 +78,7 @@ class RuntimePolicy:
             allowed_path_prefixes=("skills/",),
             allowed_extensions=frozenset({".md", ".json"}),
             runtime_mode="test",
-            expected_adk_version="2.7.1",
+            expected_adk_version="2.17.1",
             expected_adapter_version="0.1.0",
             maximum_compression_ratio=100.0,
         )
