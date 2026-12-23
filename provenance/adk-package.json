@@ -1,11 +1,11 @@
 {
   "schema_version": "1",
   "package": "google-adk",
-  "version": "2.7.1",
-  "reviewed_at": "2026-08-25",
+  "version": "2.17.1",
+  "reviewed_at": "2026-12-23",
   "registry": "https://pypi.org/simple",
-  "wheel_sha256": "cd21e37c9846a80086fd880924aa5548e625ef85178122b40cda81ef5316129f",
-  "sdist_sha256": "0485bfba1a04960a3784eb67531491475be1a3f8acefcc5c880a906857ecb3e2",
+  "wheel_sha256": "5c020ff3af8ae0a387794014e6e4683b022c0bfbfd813081dd09ef8c0a802f9f",
+  "sdist_sha256": "1876df5b9d355cf6368dddd11ae2f1e39876e256cf276483b5aa10a6d1cae8b1",
   "license_signal": "Apache-2.0",
   "status": "accepted-with-conditions",
   "conditions": [
